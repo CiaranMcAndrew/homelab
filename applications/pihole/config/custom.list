@@ -1,7 +1,22 @@
 # homelab/applications/pihole/config/custom.list
-192.168.51.218 traefik.lab
-192.168.51.218 pihole.lab
-192.168.51.218 home.lab
-192.168.51.218 portainer.lab
-192.168.51.218 jellyfin.lab
+
 192.168.51.225 proxmox.lab
+
+192.168.51.217 traefik.lab
+192.168.51.217 pihole.lab
+192.168.51.217 home.lab
+192.168.51.217 portainer.lab
+192.168.51.217 jellyfin.lab
+192.168.51.217 seerr.lab
+192.168.51.217 prowlarr.lab
+192.168.51.217 sonarr.lab
+192.168.51.217 radarr.lab
+192.168.51.217 flaresolverr.lab
+192.168.51.217 files.lab
+192.168.51.217 qbit.lab
+192.168.51.217 gluetun.lab
+192.168.51.217 myspeed.lab
+
+192.168.51.1 router.home
+192.168.1.1 vodafone.home
+192.168.51.1 router.home

@@ -103,13 +103,14 @@ services:
 
 
   filebrowser:
-    image: filebrowser/filebrowser:latest
+    image: ghcr.io/gtsteffaniak/filebrowser:stable
     container_name: filebrowser
     volumes:
-      - filebrowser-config:/config
-      - filebrowser-database:/database
-      - /media:/srv/media
-      - /downloads:/srv/downloads
+      #- filebrowser-config:/config
+      #- filebrowser-database:/database
+      - /media:/home/filebrowser/media
+      - /downloads:/home/filebrowser/downloads
+      
     command:
       - --config
       - /config/settings.json
