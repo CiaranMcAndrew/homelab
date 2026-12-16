@@ -155,7 +155,10 @@ services:
       FIREWALL_INPUT_PORTS: 8000,8085
 
     networks:
-      - traefik-network
+      traefik-network:
+        aliases:
+          - gluetun
+          - qbittorrent
     ports:
       - "8085:8085"   # qBittorrent UI
       - "8000:8000"   # Gluetun UI
