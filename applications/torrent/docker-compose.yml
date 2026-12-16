@@ -24,7 +24,7 @@ services:
     volumes:
       - qbittorrent-config:/config
       - qbittorrent-downloads:/downloads #optional
-      - /downloads:/media/downloads:rw
+      - /media/download:/downloads:rw
       - /media:/media:rw 
     restart: unless-stopped
     network_mode: "service:gluetun"
