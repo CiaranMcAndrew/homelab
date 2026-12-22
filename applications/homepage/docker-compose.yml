@@ -108,6 +108,7 @@ services:
     volumes:
       #- filebrowser-config:/config
       #- filebrowser-database:/database
+      - filebrowser-data:/home/filebrowser/data
       - /media:/home/filebrowser/media
       - /downloads:/home/filebrowser/downloads
       
@@ -138,8 +139,7 @@ volumes:
     name: homepage-data
   myspeed-data:
     name: myspeed-data
-  filebrowser-config:
-  filebrowser-database:
+  filebrowser-data:
 
 networks:
   traefik-network:
