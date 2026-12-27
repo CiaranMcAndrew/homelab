@@ -43,6 +43,10 @@ locals {
                 PROTON_USERNAME = var.proton_username
                 PROTON_PASSWORD = var.proton_password
             }   
+        },
+        {
+            name      = "automation"
+            file_path = "applications/automation/docker-compose.yml"
         }
     ]
 }
