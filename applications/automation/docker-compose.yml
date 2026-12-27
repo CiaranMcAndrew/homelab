@@ -7,8 +7,9 @@ services:
       - TZ=Europe/London
     volumes:
       - /run/dbus:/run/dbus:ro 
-      - /home/ciaran/config:/config
-    network_mode: host
+      - homeassistant-config:/config
+    networks:
+      - traefik-network
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.homeassistant.rule=Host(`homeassistant.lab`)"
@@ -21,6 +22,13 @@ services:
       - "homepage.description=Home automation"
       - "homepage.href=http://homeassistant.lab"
       - "homepage.weight=5"
+
+networks:
+  traefik-network:
+    external: true
+
+volumes:
+  homeassistant-config:
 
 # docker run -d \
 # --name homeassistant \
