@@ -188,7 +188,7 @@ services:
       - "traefik.http.routers.flaresolverr.entrypoints=web"
       - "traefik.http.services.flaresolverr.loadbalancer.server.port=8191"
       
-      - "homepage.group=Indexers"
+      - "homepage.group=Network"
       - "homepage.name=FlareSolverr"
       - "homepage.icon=flaresolverr.png"
       - "homepage.description=CloudFlare bypass"

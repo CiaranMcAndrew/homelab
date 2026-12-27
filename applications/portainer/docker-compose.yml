@@ -25,7 +25,7 @@ services:
     #   - portainer_password_hash
     # command: --admin-password "$$(cat /run/secrets/portainer_admin_password_hash)"
     labels:
-      homepage.group: Management
+      homepage.group: Infrastructure
       homepage.name: Portainer
       homepage.icon: portainer.png
       homepage.href: https://portainer.lab

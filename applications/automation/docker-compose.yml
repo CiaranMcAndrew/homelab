@@ -9,6 +9,18 @@ services:
       - /run/dbus:/run/dbus:ro 
       - /home/ciaran/config:/config
     network_mode: host
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.homeassistant.rule=Host(`homeassistant.lab`)"
+      - "traefik.http.routers.homeassistant.entrypoints=web"
+      - "traefik.http.services.homeassistant.loadbalancer.server.port=8123"
+
+      - "homepage.group=Infrastructure"
+      - "homepage.name=Home Assistant"
+      - "homepage.icon=homeassistant.png"
+      - "homepage.description=Home automation"
+      - "homepage.href=http://homeassistant.lab"
+      - "homepage.weight=5"
 
 # docker run -d \
 # --name homeassistant \
